@@ -108,21 +108,21 @@ export default function ComponentModal({ component, onClose }) {
           {activeTab === "code" && (
             <div className="relative">
               <div className="flex items-center justify-between mb-4">
-                <h3 className="text-lg font-semibold text-gray-900 dark:text-white">
+                <h3 className="sm:text-lg font-semibold text-gray-900 dark:text-white">
                   React Component Code
                 </h3>
                 <button
                   onClick={copyCode}
-                  className="flex items-center space-x-2 px-4 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors"
+                  className="flex items-center sm:text-base text-xs space-x-2 px-4 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors"
                 >
                   {copied ? (
                     <>
-                      <CheckIcon className="w-4 h-4" />
+                      <CheckIcon className="w-2.5 sm:w-4 h-2.5 sm:h-4" />
                       <span>Copied!</span>
                     </>
                   ) : (
                     <>
-                      <ClipboardIcon className="w-4 h-4" />
+                      <ClipboardIcon className="w-2.5 sm:w-4 h-2.5 sm:h-4" />
                       <span>Copy Code</span>
                     </>
                   )}

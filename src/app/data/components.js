@@ -241,6 +241,6 @@ export const sampleComponents = [
 </div>`,
     dependencies: ["TailwindCSS", "Heroicons"],
     responsive: true,
-    accessibility: "Semantic list structure and accessible button",
+    accessibility: "Semantic list structure & accessible button",
   },
 ];
